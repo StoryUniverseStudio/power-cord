@@ -18,6 +18,8 @@ READY_MADE = [   # name, settings, levels
     ('Cord 1800 with straight plug', dict(Plug='Straight'), ALL),
     ('Cord on the floor', dict(Route='Floor'), ALL),
     ('Cord to a socket', dict(Route='Socket'), ALL),
+    ('Lamp cord 1800', dict(Plug='Two pin', Thickness=.0055), ALL),
+    ('Adapter cord 900', dict(Start='Appliance', Length=.9), ALL),
 ]
 FILES = [(l, l, lambda n: True) for l in ALL]   # file suffix, level, which ready-made pieces
 

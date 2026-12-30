@@ -1,6 +1,6 @@
 # Power cord: notes for AI agents
 
-One adjustable power cord for Blender, with a three-pin American plug, that can lie on the floor or reach a socket. `README.md` explains it to people. This file covers what you need to use or change it.
+One adjustable power cord for Blender, with American plugs, that can lie on the floor, reach a socket or follow a curve. `README.md` explains it to people. This file covers what you need to use or change it.
 
 ## Files
 
@@ -31,9 +31,9 @@ cord.update_tag()
 
 ## What to rely on
 
-- **Ready-made objects:** `Cord 1800`, `Cord 1800 with straight plug`, `Cord on the floor`, `Cord to a socket`.
+- **Ready-made objects:** `Cord 1800`, `Cord 1800 with straight plug`, `Cord on the floor`, `Cord to a socket`, `Lamp cord 1800`, `Adapter cord 900`.
 - **Origin:** the start of the cord. It leaves towards +Y, the floor is Drop below, and the plug is Reach along X.
-- **Routes:** `Straight`, `Floor`, `Socket`, `Curve`. **Plugs:** `Straight`, `Flat`.
+- **Routes:** `Straight`, `Floor`, `Socket`, `Curve`. **Plugs:** `Straight`, `Flat`, `Two pin`, `None`. **Starts:** `Plain`, `Round plug`, `Appliance`.
 - **Material slots:** `Cover`, `Metal`. **UVs:** `UVMap`, in metres. **Attributes:** `wear`, on points, 0 to 1.
 - Units are metres.
 
@@ -41,6 +41,7 @@ cord.update_tag()
 
 - **Objects in the shared files sit in a row,** so set the location after appending.
 - **Curve needs a curve inside the object.** The adjustable object is a mesh, so for Curve, put the modifier on a curve object of your own.
+- **Start pieces stick out** behind the origin, by about 26 mm for the round plug and 37 mm for the appliance end.
 - **It doesn't avoid other objects.** Leave room for the bend where it starts.
 - **Length only works on Straight.** Other routes are as long as they need to be.
 
@@ -48,7 +49,7 @@ cord.update_tag()
 
 1. Edit `source/power_cord.py`, or `READY_MADE` in `source/build.py`. New settings go last.
 2. Run `blender -b --factory-startup --python-exit-code 1 -P source/build.py`. It stops if any surface has gaps.
-3. Render every route, and both plugs close up.
+3. Render every route, and every plug and start close up.
 4. Keep object names, setting names and origins the same, because other models depend on them. If one has to change, make it a new major version.
 
 ## Rules for changes

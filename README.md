@@ -1,11 +1,12 @@
 # Power cord
 
-One adjustable power cord for Blender, with a three-pin American plug, that can lie on the floor or reach a socket.
+One adjustable power cord for Blender, with American plugs, that can lie on the floor, reach a socket or follow a curve.
 
 ![Two black plugs, one flat and one straight](images/preview.jpg)
 
 - **Finds its own way:** straight, down to the floor, up to a wall socket, or along a curve you draw
-- **Two plugs:** a straight one, or a flat one that sits close to the wall
+- **Three plugs:** a straight one, a flat one that sits close to the wall, and a small one with two pins for lamps
+- **Two near ends:** a block that fits an appliance or power adapter, or a round plug for a laptop
 - **Modelled, not painted on:** ribbed grip, two flat pins and a round earth pin
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
@@ -20,12 +21,15 @@ The origin is where the cord starts. Made and tested in Blender 5.3. Older versi
 
 ![Two cords lying on the floor](images/close-up.jpg)
 
+![A lamp plug, a three-pin plug, an appliance end and a round plug](images/ends.jpg)
+
 ## Settings
 
 | Setting | What it does |
 |---|---|
 | Route | Straight, Floor, Socket, or Curve |
-| Plug | Straight or Flat |
+| Plug | Straight, Flat, Two pin, or None |
+| Start | The near end: Plain, Round plug or Appliance |
 | Length | For a straight cord |
 | Drop | From the start of the cord down to the floor |
 | Reach | Sideways to the plug. Less than 0 goes the other way |
@@ -46,12 +50,14 @@ The origin is where the cord starts. Made and tested in Blender 5.3. Older versi
 | Cord 1800 with straight plug | The same, with a straight plug |
 | Cord on the floor | Drops 15 cm and lies on the floor |
 | Cord to a socket | Drops to the floor and up to a socket |
+| Lamp cord 1800 | 1.8 m, thin, with a two-pin plug |
+| Adapter cord 900 | 90 cm, with an appliance end |
 
 Names, sizes and origins match in every file, so you can swap one level for another.
 
 ## Where the design comes from
 
-It's the common three-pin plug used in the United States. The measurements are estimates, so don't use it to make a real one. It's made to go with [Mini fridge](https://github.com/StoryUniverseStudio/mini-fridge).
+They're the common two-pin and three-pin plugs used in the United States. The measurements are estimates, so don't use it to make a real one. It's made to go with [Mini fridge](https://github.com/StoryUniverseStudio/mini-fridge), [Desk lamp](https://github.com/StoryUniverseStudio/desk-lamp) and [Power adapter](https://github.com/StoryUniverseStudio/power-adapter).
 
 ## Rebuilding it
 
@@ -82,4 +88,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** added a two-pin plug, no plug, and two kinds of near end. Cords are smoother on Curve
 - **1.0.0:** first version
